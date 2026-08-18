@@ -1,0 +1,13 @@
+# Local/server configuration
+config/db_connect.php
+.env
+.env.*
+
+# User uploads / runtime data
+uploads/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
